@@ -1,0 +1,93 @@
+## Status
+OPTIONED — NOT SLATED FOR DEVELOPMENT.
+This doc records research and a possible approach so the idea isn't lost. Nothing here should be
+built until the open question under "Go / no-go" is answered. The leading concern is that a simulated
+ball path may add no real information while adding cognitive load.
+
+## Idea
+Add a "ball motion" picture to the comparison screen: a drawing of the lane with one path per selected
+ball, so a user can see at a glance where and how each ball is expected to hook.
+
+## Prior art: bowling.com compare tool (researched 2026-11-29)
+bowling.com added a "Compare up to 3 Bowling Balls" modal to its ball listing page
+(https://www.bowling.com/shopping/all/bowling-balls/all). It includes a "BALL MOTION" chart, read
+directly from their compare script (ball_compare.js):
+
+- Inputs: only two categorical fields per ball.
+  - Length: Early / Middle / Late. Sets the bend point at 24% / 46% / 75% of the way down the lane.
+  - Hook Potential: Low / Medium / Medium-High / High. Sets the bend depth at 10% / 40% / 70% / 100%.
+- Each path is a single quadratic Bezier that starts and ends at the same height. Lane is drawn sideways
+  (approach left, pins right). Balls are offset 10px so lines don't overlap.
+- That gives exactly 12 possible shapes (3 x 4). Any two balls with the same pair of ratings draw identically.
+- The one-line "Motion" text per ball ("Skids long, snaps at the back") is a fixed 12-entry lookup on
+  the same two fields.
+- Cover, finish, core and lane condition do not affect the path. The shaded mid-lane band is identical
+  for every ball.
+- The chart carries its own disclaimer: "not exact hook shape (only a general motion reference based on
+  length and hook potential)".
+- The rest of the comparison is a plain spec table (hook potential, length, lane conditions, coverstock,
+  finish, core type, performance, series, color, price) with Shop buttons. No shareable URL. No RG or
+  differential.
+
+## The concern (why this is not slated)
+bowling.com's chart is a re-drawing of two fields that are already printed in the table directly below
+it. It adds no information, and it arguably adds confusion:
+
+1. Redundant encoding. The user already sees "Late / High". The curve says the same thing again, less
+   precisely, and has to be decoded.
+2. False precision. A smooth, continuous curve implies a measured trajectory. The input is two coarse
+   marketing ratings. Users will read meaning into the curve's exact shape, depth and endpoint, and none
+   of it is backed by data. Their own disclaimer admits this.
+3. Misleading shape. Every path is the same symmetric arc, so it can't show smooth vs. angular motion,
+   which is one of the main things bowlers actually want to compare. A path that ends where it started
+   reads as a dip, not a hook into the pocket.
+4. Implied personal prediction. Real ball motion is dominated by the bowler (speed, rev rate, axis
+   rotation/tilt), the layout and the oil pattern, none of which are inputs. Users will reasonably
+   assume "this is what the ball will do for me", which it isn't.
+
+The same critique applies to balldiff. Our data is richer (Hook Length and Ball Shape on an 11-cell
+scale, plus Flare Potential, Pattern Length, Oil Volume, ZVL category), but it is still ordinal marketing
+data. A path derived from it is still a preset; there are just more presets. More inputs do not escape
+the core problem of turning coarse ratings into a continuous-looking trajectory. And the Stacked view
+already shows Hook Length and Ball Shape for every ball on a shared scale, so the path would partly
+duplicate what is on screen.
+
+## Where it might still earn its place
+The only plausible value is integration: combining 3–4 metrics into one picture that is faster to read
+than scanning several bars. This might matter most for less experienced bowlers who don't intuitively
+know what "angular" or "late hook length" look like on a lane. Even that only holds if the picture is
+honest about uncertainty and visibly differs when the underlying data differs.
+
+## Go / no-go question
+Does a path view let users answer real comparison questions ("which ball hooks later?", "which is
+smoother?", "which one is for heavier oil?") faster or more accurately than the existing Stacked view?
+
+Suggested test before any build: mock 3–4 ball sets as static images (path view vs. Stacked view), ask a
+handful of bowlers those questions, and compare speed, accuracy and confidence. If the path view doesn't
+clearly win, drop the idea.
+
+## Cheaper alternatives that address the same need
+These are worth considering first, since they carry less risk of false precision:
+
+- Motion phrase. A short plain-language line per ball derived from Hook Length + Ball Shape (e.g.
+  "Late, angular backend"). This is arguably the most useful part of bowling.com's feature and costs
+  almost nothing.
+- Shape map. A 2D chart with Hook Length on one axis and Ball Shape on the other, each ball drawn as a
+  box covering its segment ranges. It shows the same two dimensions a path would, honestly (as ranges,
+  not a trajectory), and makes clustering and overlap between balls obvious.
+- Better Stacked view. Annotate the existing bars with plain-language anchors so the meaning of the
+  scale is clearer without adding a new visual.
+
+## Sketch, if it is ever pursued
+Only relevant if the go/no-go test favors a path view.
+
+- Inputs: Hook Length sets where the ball breaks; Ball Shape sets how sharp the transition is (gradual arc
+  vs. distinct skid / hook / roll); Flare Potential or ZVL strength sets how much it hooks; Pattern Length
+  draws the oil region in the background for context.
+- Draw ranges, not lines: where a metric spans several cells (e.g. Equinox Hook Length 8–9), render a
+  shaded band rather than a single curve, so the uncertainty is visible.
+- Draw an actual hook into the pocket (lateral movement from the outside toward the headpin), not a
+  symmetric arc.
+- Placement: a third view mode alongside Cards and Stacked, or a collapsible panel at the top of Stacked.
+- Keep a clear disclaimer that it is an illustration of Storm's published ratings, not a simulation of
+  the user's own ball motion.
