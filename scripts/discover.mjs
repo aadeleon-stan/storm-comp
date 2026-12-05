@@ -19,6 +19,13 @@ const USER_AGENT =
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+// Scalar fields worth reporting when a refresh changes them.
+const CHANGE_TRACKED_FIELDS = [
+  "name", "shortName", "imageUrl", "color", "fragrance",
+  "coreType", "coreName", "coreImageUrl",
+  "coverstockType", "coverstockName", "releaseDate",
+];
+
 /**
  * Fetch a listing page and extract product URLs.
  * @param {string} pageUrl
@@ -111,6 +118,39 @@ async function main() {
     console.log("No new balls found.");
   }
 
+  // 3b. Refresh existing balls (unless --no-refresh). Storm edits product pages
+  // after release — image URLs move, colors and specs get filled in — so
+  // re-parse every listed ball we already have. ingestBall() preserves
+  // zvlCategory/isNew and parseBall() throws rather than returning partial
+  // data, so a failed fetch leaves the existing entry untouched.
+  const refresh = !process.argv.includes("--no-refresh");
+  let refreshedCount = 0;
+
+  if (refresh) {
+    const refreshUrls = discoveredUrls.filter((url) => existingSlugs.has(urlToSlug(url)));
+    console.log(`\nRefreshing ${refreshUrls.length} existing ball(s)...`);
+
+    for (const url of refreshUrls) {
+      const slug = urlToSlug(url);
+      const prev = existing.find((b) => b.id === slug);
+      try {
+        const { ball } = await ingestBall(url);
+        const changes = CHANGE_TRACKED_FIELDS.filter((f) => prev?.[f] !== ball[f]);
+        if (changes.length > 0) {
+          refreshedCount++;
+          console.log(`  ~ ${ball.shortName ?? ball.id}: updated ${changes.join(", ")}`);
+        }
+      } catch (err) {
+        console.log(`  ✗ ${slug}: ${err.message} (keeping existing entry)`);
+      }
+      await sleep(1500);
+    }
+
+    console.log(`Refresh complete: ${refreshedCount} ball(s) changed`);
+  } else {
+    console.log("\nSkipping refresh of existing balls (--no-refresh).");
+  }
+
   // 4. Archive detection — reload DB after ingestion
   const updated = JSON.parse(readFileSync(DATA_PATH, "utf8"));
   let archivedCount = 0;
@@ -144,6 +184,7 @@ async function main() {
   console.log(`\n=== Summary ===`);
   console.log(`Listed on Storm site: ${discoveredUrls.length}`);
   console.log(`New balls ingested: ${newUrls.length}`);
+  console.log(`Existing balls refreshed: ${refreshedCount}`);
   console.log(`Database total: ${final.length} (${activeCount} active, ${archivedTotal} archived)`);
 }
 

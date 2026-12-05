@@ -4,7 +4,7 @@
     "name": "Storm Equinox Bowling Ball",
     "shortName": "Equinox",
     "brand": "Storm",
-    "url": "https://www.stormbowling.com/storm-equinox-bowling-ball\r",
+    "url": "https://www.stormbowling.com/storm-equinox-bowling-ball",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVEQ/BBMVEQ.png",
     "color": "Goldenrod/Deep Violet/Chromium",
     "fragrance": "Blueberry Crumble",
@@ -53,7 +53,7 @@
     "name": "Storm Ion Max Pearl Bowling Ball",
     "shortName": "Ion Max Pearl",
     "brand": "Storm",
-    "url": "https://www.stormbowling.com/storm-ion-max-pearl-bowling-ball\r",
+    "url": "https://www.stormbowling.com/storm-ion-max-pearl-bowling-ball",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVIM/BBMVIM@1.png",
     "color": "Cobalt/Aqua/Ivory",
     "fragrance": "Pineapple Cherry Delight",
@@ -62,7 +62,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/S_Element_Max_AI/S_Element_Max_AI_00000.png",
     "coverstockType": "Pearl",
     "coverstockName": "NRG Pearl",
-    "zvlCategory": "Strong/Sharp",
+    "releaseDate": "2026-03-13",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -94,14 +95,15 @@
         "segmentStart": 3,
         "segmentEnd": 7
       }
-    ]
+    ],
+    "zvlCategory": "Strong/Sharp"
   },
   {
     "id": "storm-ion-max-bowling-ball",
     "name": "Storm Ion Max Bowling Ball – High‑Performance Heavy‑Oil Asymmetric",
     "shortName": "Ion Max",
     "brand": "Storm",
-    "url": "https://www.stormbowling.com/storm-ion-max-bowling-ball\r",
+    "url": "https://www.stormbowling.com/storm-ion-max-bowling-ball",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVIO/BBMVIO.png",
     "color": "Neon Pink/Indigo/White",
     "fragrance": "Strawberry Milkshake",
@@ -110,7 +112,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/S_Element_Max_AI/S_Element_Max_AI_00000.png",
     "coverstockType": "Solid",
     "coverstockName": "NRG Solid",
-    "zvlCategory": "Strong/Smooth",
+    "releaseDate": "2024-09-20",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -142,14 +145,15 @@
         "segmentStart": 1,
         "segmentEnd": 2
       }
-    ]
+    ],
+    "zvlCategory": "Strong/Smooth"
   },
   {
     "id": "storm-equinox-solid-bowling-ball",
     "name": "Storm EquinoX Solid Bowling Ball – High-Hook Performance",
     "shortName": "EquinoX Solid",
     "brand": "Storm",
-    "url": "https://www.stormbowling.com/storm-equinox-solid-bowling-ball\r",
+    "url": "https://www.stormbowling.com/storm-equinox-solid-bowling-ball",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVXD/BBMVXD@1.png",
     "color": "Dark Green/Black/White",
     "fragrance": "Cherry Apple Slush",
@@ -158,7 +162,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/S_Solarion_AI/S_Solarion_AI_00000.png",
     "coverstockType": "Solid",
     "coverstockName": "A2S Solid",
-    "zvlCategory": "Strong/Smooth",
+    "releaseDate": "2025-10-17",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -190,14 +195,15 @@
         "segmentStart": 2,
         "segmentEnd": 5
       }
-    ]
+    ],
+    "zvlCategory": "Strong/Smooth"
   },
   {
     "id": "storm-ion-pro-solid-bowling-ball",
     "name": "Storm Ion Pro Solid Bowling Ball – Benchmark Asymmetric Solid Reactive",
     "shortName": "Ion Pro Solid",
     "brand": "Storm",
-    "url": "https://www.stormbowling.com/storm-ion-pro-solid-bowling-ball\r",
+    "url": "https://www.stormbowling.com/storm-ion-pro-solid-bowling-ball",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVIS/BBMVIS.png",
     "color": "Capri Blue",
     "fragrance": "Blueberry Donut",
@@ -206,7 +212,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/S_Element_Tour_AI/S_Element_Tour_AI_00000.png",
     "coverstockType": "Solid",
     "coverstockName": "TX-16 Solid",
-    "zvlCategory": "Medium/Smooth",
+    "releaseDate": "2025-06-20",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -238,14 +245,15 @@
         "segmentStart": 4,
         "segmentEnd": 9
       }
-    ]
+    ],
+    "zvlCategory": "Medium/Smooth"
   },
   {
     "id": "storm-ion-pro-bowling-ball",
     "name": "Storm Ion Pro Bowling Ball – Benchmark Asymmetric Hybrid",
     "shortName": "Ion Pro",
     "brand": "Storm",
-    "url": "https://www.stormbowling.com/storm-ion-pro-bowling-ball\r",
+    "url": "https://www.stormbowling.com/storm-ion-pro-bowling-ball",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVIP/BBMVIP.png",
     "color": "Navy/Carbon/Steel",
     "fragrance": "Kiwi Tart",
@@ -294,7 +302,7 @@
     "name": "Storm Next Factor Bowling Ball",
     "shortName": "Next Factor",
     "brand": "Storm",
-    "url": "https://www.stormbowling.com/storm-next-factor-bowling-ball\r",
+    "url": "https://www.stormbowling.com/storm-next-factor-bowling-ball",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVXF/BBMVXF.png",
     "color": "Midnight",
     "fragrance": "Dark Berry",
@@ -303,7 +311,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/S_RAD-TQ/S_RAD-TQ_00000.png",
     "coverstockType": "Pearl",
     "coverstockName": "R3S Pearl",
-    "zvlCategory": "Medium/Smooth",
+    "releaseDate": "2025-12-19",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -335,7 +344,8 @@
         "segmentStart": 7,
         "segmentEnd": 9
       }
-    ]
+    ],
+    "zvlCategory": "Medium/Smooth"
   },
   {
     "id": "storm-identity-bcp-bowling-ball",
@@ -351,7 +361,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/S_ID_AI/S_ID_AI_00000.png",
     "coverstockType": "Pearl",
     "coverstockName": "REX Pearl",
-    "zvlCategory": "Strong/Sharp",
+    "releaseDate": "2025-07-01",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -383,7 +394,8 @@
         "segmentStart": 5,
         "segmentEnd": 8
       }
-    ]
+    ],
+    "zvlCategory": "Strong/Sharp"
   },
   {
     "id": "storm-identity-bowling-ball",
@@ -399,7 +411,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/S_ID_AI/S_ID_AI_00000.png",
     "coverstockType": "Pearl",
     "coverstockName": "REX Pearl",
-    "zvlCategory": "Strong/Sharp",
+    "releaseDate": "2025-04-02",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -431,14 +444,15 @@
         "segmentStart": 5,
         "segmentEnd": 8
       }
-    ]
+    ],
+    "zvlCategory": "Strong/Sharp"
   },
   {
     "id": "storm-concept-bowling-ball",
     "name": "Storm Concept Bowling Ball",
     "shortName": "Concept",
     "brand": "Storm",
-    "url": "https://www.stormbowling.com/storm-concept-bowling-ball\r",
+    "url": "https://www.stormbowling.com/storm-concept-bowling-ball",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVCN/BBMVCN@1.png",
     "color": "Teal/Imperial Blue",
     "fragrance": "Blueberry Fritter",
@@ -447,7 +461,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/S_Radius/S_Radius_00000.png",
     "coverstockType": "Pearl",
     "coverstockName": "ARC Pearl",
-    "zvlCategory": "Urethane/Urethane-Like",
+    "releaseDate": "2026-02-27",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -479,14 +494,15 @@
         "segmentStart": 2,
         "segmentEnd": 7
       }
-    ]
+    ],
+    "zvlCategory": "Urethane/Urethane-Like"
   },
   {
     "id": "storm-bionic-bowling-ball",
     "name": "Storm Bionic Bowling Ball",
     "shortName": "Bionic",
     "brand": "Storm",
-    "url": "https://www.stormbowling.com/storm-bionic-bowling-ball\r",
+    "url": "https://www.stormbowling.com/storm-bionic-bowling-ball",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVBI/BBMVBI.png",
     "color": "Electric Blue/Magenta/Deep Purple",
     "fragrance": "Cherry Cobbler",
@@ -495,7 +511,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/S_Torsion_AI/S_Torsion_AI_00000.png",
     "coverstockType": "Hybrid",
     "coverstockName": "NRG Hybrid",
-    "zvlCategory": "Medium/Smooth",
+    "releaseDate": "2026-02-27",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -527,14 +544,15 @@
         "segmentStart": 3,
         "segmentEnd": 5
       }
-    ]
+    ],
+    "zvlCategory": "Medium/Smooth"
   },
   {
     "id": "storm-iq-tour-ai-bowling-ball",
     "name": "Storm !Q Tour A.I. Bowling Ball – Hybrid Benchmark with A.I. Core",
     "shortName": "!Q Tour A.I.",
     "brand": "Storm",
-    "url": "https://www.stormbowling.com/storm-iq-tour-ai-bowling-ball\r",
+    "url": "https://www.stormbowling.com/storm-iq-tour-ai-bowling-ball",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVQA/BBMVQA@1.png",
     "color": "Emerald/Black",
     "fragrance": "Apple Cider Donut",
@@ -583,7 +601,7 @@
     "name": "Storm !Q Tour 78/U Bowling Ball – New Urethane Control Weapon",
     "shortName": "!Q Tour 78/U",
     "brand": "Storm",
-    "url": "https://www.stormbowling.com/storm-iq-tour-78u-bowling-ball\r",
+    "url": "https://www.stormbowling.com/storm-iq-tour-78u-bowling-ball",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVLL/BBMVLL.png",
     "color": "Crimson",
     "fragrance": "None",
@@ -592,7 +610,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/S_C3C/S_C3C_00000.png",
     "coverstockType": "Urethane",
     "coverstockName": "Controll 78 Urethane",
-    "zvlCategory": "Urethane/Urethane-Like",
+    "releaseDate": "2023-12-15",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -624,14 +643,15 @@
         "segmentStart": 1,
         "segmentEnd": 3
       }
-    ]
+    ],
+    "zvlCategory": "Urethane/Urethane-Like"
   },
   {
     "id": "storm-phaze-ii-pearl-bowling-ball",
     "name": "Storm Phaze II Pearl Bowling Ball",
     "shortName": "Phaze II Pearl",
     "brand": "Storm",
-    "url": "https://www.stormbowling.com/storm-phaze-ii-pearl-bowling-ball\r",
+    "url": "https://www.stormbowling.com/storm-phaze-ii-pearl-bowling-ball",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVZP/BBMVZP_00000.png",
     "color": "Red/Blue/Purple",
     "fragrance": "Frosted Cinnamon Roll",
@@ -640,7 +660,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/S_Velocity/S_Velocity_00000.png",
     "coverstockType": "Pearl",
     "coverstockName": "TX-25 Pearl",
-    "zvlCategory": "Medium/Sharp",
+    "releaseDate": "2025-11-28",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -672,14 +693,15 @@
         "segmentStart": 5,
         "segmentEnd": 7
       }
-    ]
+    ],
+    "zvlCategory": "Medium/Sharp"
   },
   {
     "id": "storm-phaze-ii-bowling-ball",
     "name": "Storm Phaze II Bowling Ball – High‑Performance Symmetric Solid Reactive",
     "shortName": "Phaze II",
     "brand": "Storm",
-    "url": "https://www.stormbowling.com/storm-phaze-ii-bowling-ball\r",
+    "url": "https://www.stormbowling.com/storm-phaze-ii-bowling-ball",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMTZA/BBMTZA.png",
     "color": "Red/Blue/Purple",
     "fragrance": "Red Velvet Cake",
@@ -688,7 +710,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/S_Velocity/S_Velocity_00000.png",
     "coverstockType": "Solid",
     "coverstockName": "TX-16 Solid",
-    "zvlCategory": "Medium/Smooth",
+    "releaseDate": "2016-10-04",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -720,14 +743,15 @@
         "segmentStart": 1,
         "segmentEnd": 4
       }
-    ]
+    ],
+    "zvlCategory": "Medium/Smooth"
   },
   {
     "id": "storm-iq-tour-edition-bowling-ball",
     "name": "Storm IQ Tour Edition Bowling Ball – Benchmark Solid Reactive",
     "shortName": "IQ Tour Edition",
     "brand": "Storm",
-    "url": "https://www.stormbowling.com/storm-iq-tour-edition-bowling-ball\r",
+    "url": "https://www.stormbowling.com/storm-iq-tour-edition-bowling-ball",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMTQT/BBMTQT.png",
     "color": "Midnight Blue",
     "fragrance": "Apple Crisp",
@@ -736,7 +760,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/S_C3C/S_C3C_00000.png",
     "coverstockType": "Solid",
     "coverstockName": "R2S Solid",
-    "zvlCategory": "Weak/Smooth",
+    "releaseDate": "2012-07-10",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -768,14 +793,15 @@
         "segmentStart": 2,
         "segmentEnd": 9
       }
-    ]
+    ],
+    "zvlCategory": "Weak/Smooth"
   },
   {
     "id": "bbmvrc-rocket-ai",
     "name": "Storm Rocket A.I. Bowling Ball – Medium to Dry Lane Performance",
     "shortName": "Rocket A.I.",
     "brand": "Storm",
-    "url": "https://www.stormbowling.com/products/equipment/bowling-balls/bbmvrc-rocket-ai\r",
+    "url": "https://www.stormbowling.com/products/equipment/bowling-balls/bbmvrc-rocket-ai",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVRC/BBMVRC.png",
     "color": "Chrome/Wine",
     "fragrance": "Frosted Berry",
@@ -824,7 +850,7 @@
     "name": "Storm Pitch Black Bowling Ball – Urethane Control Weapon",
     "shortName": "Pitch Black",
     "brand": "Storm",
-    "url": "https://www.stormbowling.com/storm-pitch-black-bowling-ball\r",
+    "url": "https://www.stormbowling.com/storm-pitch-black-bowling-ball",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMTUB/BBMTUB.png",
     "color": "Black",
     "fragrance": "None",
@@ -833,7 +859,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/S_Capacitor/S_Capacitor_00000.png",
     "coverstockType": "Urethane",
     "coverstockName": "Controll Urethane",
-    "zvlCategory": "Urethane/Urethane-Like",
+    "releaseDate": "2014-05-27",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -865,7 +892,8 @@
         "segmentStart": 1,
         "segmentEnd": 2
       }
-    ]
+    ],
+    "zvlCategory": "Urethane/Urethane-Like"
   },
   {
     "id": "storm-hy-road-40-bowling-ball",
@@ -930,7 +958,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/S_Inverted_Fe2/S_Inverted_Fe2_00000.png",
     "coverstockType": "Hybrid",
     "coverstockName": "R2S Hybrid",
-    "zvlCategory": "Weak/Sharp",
+    "releaseDate": "2008-11-18",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -962,7 +991,8 @@
         "segmentStart": 9,
         "segmentEnd": 10
       }
-    ]
+    ],
+    "zvlCategory": "Weak/Sharp"
   },
   {
     "id": "storm-phaze-ai-bowling-ball",
@@ -1067,7 +1097,7 @@
     "name": "Storm Monsoon Bowling Ball",
     "shortName": "Monsoon",
     "brand": "Storm",
-    "url": "https://www.stormbowling.com/products/equipment/bowling-balls/bbmvmn-monsoon\r",
+    "url": "https://www.stormbowling.com/products/equipment/bowling-balls/bbmvmn-monsoon",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVMN/BBMVMN@1.png",
     "color": "Plum/Emerald",
     "fragrance": "Grapple",
@@ -1116,7 +1146,7 @@
     "name": "Storm Typhoon Bowling Ball – Mid‑Performance Pearl Reactive",
     "shortName": "Typhoon",
     "brand": "Storm",
-    "url": "https://www.stormbowling.com/storm-typhoon-bowling-ball\r",
+    "url": "https://www.stormbowling.com/storm-typhoon-bowling-ball",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVTY/BBMVTY.png",
     "color": "Royal Purple/Steel",
     "fragrance": "Grape Punch",
@@ -1125,7 +1155,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/S_Atmos_AI/S_Atmos_AI_00000.png",
     "coverstockType": "Pearl",
     "coverstockName": "Reactor Pearl",
-    "zvlCategory": "Weak/Sharp",
+    "releaseDate": "2025-04-18",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -1157,14 +1188,15 @@
         "segmentStart": 9,
         "segmentEnd": 11
       }
-    ]
+    ],
+    "zvlCategory": "Weak/Sharp"
   },
   {
     "id": "storm-tropical-surge-bowling-ball-black-blue-pink",
     "name": "Storm Tropical Surge Bowling Ball – Entry‑Level Reactive for Dry/Medium Oil",
     "shortName": "Tropical Surge",
     "brand": "Storm",
-    "url": "https://www.stormbowling.com/storm-tropical-surge-bowling-ball-black-blue-pink\r",
+    "url": "https://www.stormbowling.com/storm-tropical-surge-bowling-ball-black-blue-pink",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BT1VKK/Tropical_Surge_Black-Blue-Pink.PNG",
     "color": "Black/Blue/Pink",
     "fragrance": "Vanilla Cupcake",
@@ -1173,7 +1205,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/S_Surge Core/S_Surge Core_00000.png",
     "coverstockType": "Solid",
     "coverstockName": "Reactor Solid",
-    "zvlCategory": "Weak/Sharp",
+    "releaseDate": null,
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -1205,14 +1238,15 @@
         "segmentStart": 10,
         "segmentEnd": 11
       }
-    ]
+    ],
+    "zvlCategory": "Weak/Sharp"
   },
   {
     "id": "storm-tropical-surge-bowling-ball-red-blue-purple",
     "name": "Storm Tropical Surge Bowling Ball – Entry‑Level Reactive for Dry/Medium Oil",
     "shortName": "Tropical Surge",
     "brand": "Storm",
-    "url": "https://www.stormbowling.com/storm-tropical-surge-bowling-ball-red-blue-purple\r",
+    "url": "https://www.stormbowling.com/storm-tropical-surge-bowling-ball-red-blue-purple",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BT1VWP/Tropical_Surge_Red_White_Purple.png",
     "color": "Red/White/Purple",
     "fragrance": "Red Hot Cinnamon",
@@ -1261,7 +1295,7 @@
     "name": "Storm Norm Duke Clear Bowling Ball",
     "shortName": "Norm Duke Clear",
     "brand": "Storm",
-    "url": "https://www.stormbowling.com/storm-norm-duke-clear-bowling-ball\r",
+    "url": "https://www.stormbowling.com/storm-norm-duke-clear-bowling-ball",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBPVND/BBPVND@1.png",
     "color": "Clear/Blue",
     "fragrance": null,
@@ -1270,7 +1304,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/S_Cube/S_Cube_00000.png",
     "coverstockType": null,
     "coverstockName": "Poly Clear",
-    "zvlCategory": null,
+    "releaseDate": "2026-04-10",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -1303,14 +1338,14 @@
         "segmentEnd": 11
       }
     ],
-    "archived": false
+    "zvlCategory": null
   },
   {
     "id": "roto-grip-transformer-bowling-ball",
     "name": "Roto Grip Transformer Bowling Ball",
     "shortName": "Transformer",
     "brand": "Roto Grip",
-    "url": "https://www.stormbowling.com/roto-grip-transformer-bowling-ball\r",
+    "url": "https://www.stormbowling.com/roto-grip-transformer-bowling-ball",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMRLL/IMG_2463.png",
     "color": "Indigo/Violet/Slate",
     "fragrance": null,
@@ -1319,7 +1354,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/R_Morph_Wing/R_Morph_Wing_00000.png",
     "coverstockType": "Solid",
     "coverstockName": "VR1 Solid",
-    "zvlCategory": "Strong/Smooth",
+    "releaseDate": "2026-01-23",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -1352,7 +1388,7 @@
         "segmentEnd": 5
       }
     ],
-    "archived": false
+    "zvlCategory": "Strong/Smooth"
   },
   {
     "id": "roto-grip-rst-hyperdrive-bowling-ball",
@@ -1417,7 +1453,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/R_RST_AI/R_RST_AI_00000.png",
     "coverstockType": "Pearl",
     "coverstockName": "U-R1 Pearl",
-    "zvlCategory": "Medium/Sharp",
+    "releaseDate": "2025-09-19",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -1450,14 +1487,14 @@
         "segmentEnd": 7
       }
     ],
-    "archived": false
+    "zvlCategory": "Medium/Sharp"
   },
   {
     "id": "roto-grip-gremlin-tour-x-bowling-ball",
     "name": "Roto Grip Gremlin Tour X Bowling Ball",
     "shortName": "Gremlin Tour X",
     "brand": "Roto Grip",
-    "url": "https://www.stormbowling.com/roto-grip-gremlin-tour-x-bowling-ball\r",
+    "url": "https://www.stormbowling.com/roto-grip-gremlin-tour-x-bowling-ball",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMRGV/BBMRGV.png",
     "color": "Smoke/Velvet/Ink",
     "fragrance": null,
@@ -1466,7 +1503,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/R_Rondure_TourX/R_Rondure_TourX_00000.png",
     "coverstockType": "Hybrid",
     "coverstockName": "VR1 Hybrid",
-    "zvlCategory": "Medium/Smooth",
+    "releaseDate": "2026-03-13",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -1499,14 +1537,14 @@
         "segmentEnd": 6
       }
     ],
-    "archived": false
+    "zvlCategory": "Medium/Smooth"
   },
   {
     "id": "roto-grip-gremlin-bowling-ball",
     "name": "Roto Grip Gremlin Bowling Ball – Skid-Flip Action for Medium/Heavy Oil",
     "shortName": "Gremlin",
     "brand": "Roto Grip",
-    "url": "https://www.stormbowling.com/roto-grip-gremlin-bowling-ball\r",
+    "url": "https://www.stormbowling.com/roto-grip-gremlin-bowling-ball",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMRGX/Gremlin.png",
     "color": "Plum/Raisen/Tanzanite",
     "fragrance": "",
@@ -1515,7 +1553,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/R_Rondure_MaxD/R_Rondure_MaxD_00000.png",
     "coverstockType": "Pearl",
     "coverstockName": "V-R1 Pearl",
-    "zvlCategory": "Medium/Sharp",
+    "releaseDate": "2025-07-18",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -1548,7 +1587,7 @@
         "segmentEnd": 9
       }
     ],
-    "archived": false
+    "zvlCategory": "Medium/Sharp"
   },
   {
     "id": "roto-grip-rockstar-amped-bowling-ball",
@@ -1653,7 +1692,7 @@
     "name": "Roto Grip Ultimate Wrecker Bowling Ball – Versatile Hybrid Reactive",
     "shortName": "Ultimate Wrecker",
     "brand": "Roto Grip",
-    "url": "https://www.stormbowling.com/roto-grip-ultimate-wrecker-bowling-ball\r",
+    "url": "https://www.stormbowling.com/roto-grip-ultimate-wrecker-bowling-ball",
     "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMRUW/BBMRUW.png",
     "color": "Cherry/Old Gold/Wine",
     "fragrance": "",
@@ -1809,7 +1848,8 @@
     "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/G_Blast_AI/G_Blast_AI_00000.png",
     "coverstockType": "Solid",
     "coverstockName": "91 Solid",
-    "zvlCategory": "Medium/Smooth",
+    "releaseDate": "2026-01-30",
+    "archived": false,
     "metrics": [
       {
         "name": "Flare Potential",
@@ -1842,7 +1882,7 @@
         "segmentEnd": 3
       }
     ],
-    "archived": false
+    "zvlCategory": "Medium/Smooth"
   },
   {
     "id": "900-global-cove-bowling-ball",
@@ -2037,7 +2077,8 @@
         "segmentStart": 2,
         "segmentEnd": 3
       }
-    ]
+    ],
+    "zvlCategory": null
   },
   {
     "id": "storm-equinox-hybrid-bowling-ball",
@@ -2045,7 +2086,7 @@
     "shortName": "Equinox Hybrid",
     "brand": "Storm",
     "url": "https://www.stormbowling.com/storm-equinox-hybrid-bowling-ball",
-    "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVXY/BBMVXY.png?v=c698f9ad",
+    "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVXY/BBMVXY@1.png?v=9705ff08",
     "color": "Nebula/Flare/Void",
     "fragrance": "Orange Creamsicle",
     "coreType": "Asymmetric",
@@ -2136,7 +2177,8 @@
         "segmentStart": 6,
         "segmentEnd": 10
       }
-    ]
+    ],
+    "zvlCategory": null
   },
   {
     "id": "storm-rocket-ai-bowling-ball",
@@ -2285,7 +2327,8 @@
         "segmentStart": 10,
         "segmentEnd": 11
       }
-    ]
+    ],
+    "zvlCategory": null
   },
   {
     "id": "roto-grip-transform-pearl-bowling-ball",
@@ -2334,7 +2377,8 @@
         "segmentStart": 5,
         "segmentEnd": 8
       }
-    ]
+    ],
+    "zvlCategory": null
   },
   {
     "id": "roto-grip-wicked-gremlin-bowling-ball",
@@ -2433,7 +2477,8 @@
         "segmentStart": 3,
         "segmentEnd": 5
       }
-    ]
+    ],
+    "zvlCategory": null
   },
   {
     "id": "900-global-viking-conquest-bowling-ball",

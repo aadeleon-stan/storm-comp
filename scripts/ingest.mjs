@@ -21,6 +21,13 @@ const USER_AGENT =
 // Helper: strip Storm's internal brand prefix (e.g. "S_AI" → "AI", "R_Nanostar Solid" → "Nanostar Solid")
 const stripPrefix = (s) => s ? s.replace(/^[A-Z]_/, "").replace(/_/g, " ").trim() : null;
 
+// Fields kept from the previous entry when a re-parse comes back empty.
+const STICKY_FIELDS = [
+  "releaseDate", "imageUrl", "color", "fragrance",
+  "coreType", "coreName", "coreImageUrl",
+  "coverstockType", "coverstockName",
+];
+
 /**
  * Fetch and parse a Storm product page, returning the ball data.
  * Does NOT read/write balls.json — caller is responsible for persistence.
@@ -29,6 +36,7 @@ const stripPrefix = (s) => s ? s.replace(/^[A-Z]_/, "").replace(/_/g, " ").trim(
  * @throws {Error} on fetch failure or missing data
  */
 export async function parseBall(url) {
+  url = url.trim();
   const res = await fetch(url, { headers: { "User-Agent": USER_AGENT } });
   if (!res.ok) {
     throw new Error(`HTTP ${res.status} ${res.statusText} for ${url}`);
@@ -216,7 +224,12 @@ export async function ingestBall(url) {
     const prev = existing[idx];
     ball.zvlCategory = ball.zvlCategory ?? prev.zvlCategory ?? null;
     if (prev.isNew !== undefined) ball.isNew = prev.isNew;
-    if (prev.releaseDate && !ball.releaseDate) ball.releaseDate = prev.releaseDate;
+    // Storm occasionally strips these fields from older product pages. A re-parse
+    // that finds nothing is not evidence the ball lost its color or core, so fall
+    // back to the last value we successfully read.
+    for (const field of STICKY_FIELDS) {
+      if (prev[field] && !ball[field]) ball[field] = prev[field];
+    }
     existing[idx] = ball;
     isUpdate = true;
   } else {

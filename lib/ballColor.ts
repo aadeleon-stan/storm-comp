@@ -61,21 +61,59 @@ const COLOR_MAP: Record<string, string> = {
   "charcoal":        "#4B5563",
   "coal":            "#374151",
   "ash":             "#9CA3AF",
+  // names seen on 2026 releases
+  "amethyst":        "#9333EA",
+  "black pearl":     "#52525B",
+  "cerulean":        "#0EA5E9",
+  "citrine":         "#CA8A04",
+  "flare":           "#F97316",
+  "gray":            "#9CA3AF",
+  "grey":            "#9CA3AF",
+  "nebula":          "#7C3AED",
+  "pitch black":     "#3F3F46",
+  "rose":            "#F43F5E",
+  "shadow":          "#44403C",
+  "turquoise":       "#2DD4BF",
+  "void":            "#1E1B4B",
 };
 
 const FALLBACK = "#ef4444";
 
+// Finish words Storm appends to a color name ("Amethyst Pearl"); they describe
+// the coverstock, not the hue, so they can be dropped when looking up a color.
+const FINISH_WORDS = /\s+(pearl|solid|hybrid|urethane|reactive|sparkle|metallic)$/i;
+
+/**
+ * Resolve one color name (e.g. "Amethyst Pearl") to a hex value.
+ * Tries the full name, then the name without a trailing finish word, then
+ * the last and first words — so a new Storm color name usually still lands on
+ * a sensible hue instead of silently dropping out of the swatch list.
+ */
+function resolveColorName(token: string): string | undefined {
+  const name = token.trim().toLowerCase();
+  if (!name) return undefined;
+  if (COLOR_MAP[name]) return COLOR_MAP[name];
+
+  const base = name.replace(FINISH_WORDS, "").trim();
+  if (base !== name && COLOR_MAP[base]) return COLOR_MAP[base];
+
+  const words = base.split(/\s+/);
+  if (words.length > 1) {
+    return COLOR_MAP[words[words.length - 1]] ?? COLOR_MAP[words[0]];
+  }
+  return undefined;
+}
+
 export function getBallColor(colorString: string | null): string {
   if (!colorString) return FALLBACK;
-  const primary = colorString.split("/")[0].trim().toLowerCase();
-  return COLOR_MAP[primary] ?? FALLBACK;
+  return resolveColorName(colorString.split("/")[0]) ?? FALLBACK;
 }
 
 export function getBallColors(colorString: string | null): string[] {
   if (!colorString) return [FALLBACK];
   const resolved = colorString
     .split("/")
-    .map((s) => COLOR_MAP[s.trim().toLowerCase()])
+    .map(resolveColorName)
     .filter(Boolean) as string[];
   // deduplicate consecutive identical values
   const deduped = resolved.filter((c, i) => i === 0 || c !== resolved[i - 1]);
