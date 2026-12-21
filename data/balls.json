@@ -2829,5 +2829,103 @@
       }
     ],
     "zvlCategory": "Medium/Smooth"
+  },
+  {
+    "id": "storm-eos-bowling-ball",
+    "name": "Storm EOS Bowling Ball",
+    "shortName": "Eos",
+    "brand": "Storm",
+    "url": "https://www.stormbowling.com/storm-eos-bowling-ball",
+    "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVEO/BBMVEO.png?v=a2401153",
+    "color": "3-tone Purple",
+    "fragrance": "Kiwi Tart",
+    "coreType": "Asymmetric",
+    "coreName": "Axis Gradient AI",
+    "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/S_Axis_Gradient_AI/S_Axis_Gradient_AI_00000.png",
+    "coverstockType": "Solid",
+    "coverstockName": "N2X Solid",
+    "releaseDate": "2027-01-15",
+    "archived": false,
+    "metrics": [
+      {
+        "name": "Flare Potential",
+        "segmentStart": 10,
+        "segmentEnd": 10
+      },
+      {
+        "name": "Ball Shape",
+        "segmentStart": 5,
+        "segmentEnd": 8
+      },
+      {
+        "name": "Hook Length",
+        "segmentStart": 2,
+        "segmentEnd": 6
+      },
+      {
+        "name": "Oil Volume",
+        "segmentStart": 6,
+        "segmentEnd": 10
+      },
+      {
+        "name": "Pattern Length",
+        "segmentStart": 6,
+        "segmentEnd": 10
+      },
+      {
+        "name": "Lane Condition",
+        "segmentStart": 1,
+        "segmentEnd": 6
+      }
+    ]
+  },
+  {
+    "id": "roto-grip-gremlin-stp-bowling-ball",
+    "name": "Roto Grip Gremlin STP Bowling Ball",
+    "shortName": "Gremlin STP",
+    "brand": "Roto Grip",
+    "url": "https://www.stormbowling.com/roto-grip-gremlin-stp-bowling-ball",
+    "imageUrl": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMRGJ/BBMRGJ.png?v=e3712afa",
+    "color": "Shadow/Teal/Platinum",
+    "fragrance": null,
+    "coreType": "Asymmetric",
+    "coreName": "Rondure MaxD",
+    "coreImageUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Coresequencing/R_Rondure_MaxD/R_Rondure_MaxD_00000.png",
+    "coverstockType": "Pearl",
+    "coverstockName": "VR2 Pearl",
+    "releaseDate": "2027-01-15",
+    "archived": false,
+    "metrics": [
+      {
+        "name": "Flare Potential",
+        "segmentStart": 11,
+        "segmentEnd": 11
+      },
+      {
+        "name": "Ball Shape",
+        "segmentStart": 8,
+        "segmentEnd": 10
+      },
+      {
+        "name": "Hook Length",
+        "segmentStart": 8,
+        "segmentEnd": 10
+      },
+      {
+        "name": "Oil Volume",
+        "segmentStart": 5,
+        "segmentEnd": 9
+      },
+      {
+        "name": "Pattern Length",
+        "segmentStart": 5,
+        "segmentEnd": 9
+      },
+      {
+        "name": "Lane Condition",
+        "segmentStart": 5,
+        "segmentEnd": 9
+      }
+    ]
   }
 ]
